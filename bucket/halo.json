@@ -1,10 +1,10 @@
 {
-  "version": "0.2.209",
+  "version": "0.2.228",
   "description": "CLI for the Halo platform",
   "homepage": "https://github.com/mTABNPD/halo-platform-cli",
   "license": "Proprietary",
-  "url": "https://github.com/mTABNPD/scoop-bucket/releases/download/v0.2.209/halo-windows-x64.zip",
-  "hash": "89b98bce6d27a458bfb4b6caa3b5d9c7026396c37b92e5f18f3a7f67ec1d2552",
+  "url": "https://github.com/mTABNPD/scoop-bucket/releases/download/v0.2.228/halo-windows-x64.zip",
+  "hash": "92d2ced0ec753cedf96df1e7e2b4e1fb68d6462e07382d12461b8ef732476cf3",
   "bin": "halo.exe",
   "checkver": {
     "github": "https://github.com/mTABNPD/halo-platform-cli"
