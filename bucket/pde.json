@@ -1,10 +1,10 @@
 {
-  "version": "0.1.41",
+  "version": "0.1.42",
   "description": "Internal mTAB developer CLI",
   "homepage": "https://github.com/mTABNPD/mtab-pde-cli",
   "license": "Proprietary",
-  "url": "https://github.com/mTABNPD/scoop-bucket/releases/download/pde-v0.1.41/pde-windows-x64.zip",
-  "hash": "6bb6893c12f5046885a0af23891abcef50835dfa17ac6f1df32bf7803c36e4b1",
+  "url": "https://github.com/mTABNPD/scoop-bucket/releases/download/pde-v0.1.42/pde-windows-x64.zip",
+  "hash": "373d72a6c9f30b32da2d7bdf938c442b0175a44c0320f4cd9b66f0341ce53b49",
   "bin": "pde.exe",
   "checkver": {
     "github": "https://github.com/mTABNPD/mtab-pde-cli"
